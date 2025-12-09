@@ -1,0 +1,49 @@
+quiz.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz – Responsive Web Design & Accessibility</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <h1 class="logo">RWD & Accessibility</h1>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="research.html" class="nav-link">Research</a>
+        <a href="quiz.html" class="nav-link active">Quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Responsive Web Design & Accessibility Quiz</h2>
+    <p>
+      Answer the questions below to check your understanding of the concepts
+      used in this project.
+    </p>
+
+    <section id="quiz-container" class="quiz-container">
+      <!-- Questions will be injected by JavaScript -->
+    </section>
+
+    <div class="quiz-actions">
+      <button id="submit-quiz" class="btn">Submit Quiz</button>
+      <button id="reset-quiz" class="btn btn-secondary">Reset</button>
+    </div>
+
+    <div id="quiz-result" class="quiz-result" aria-live="polite"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Responsive Web Design & Accessibility Project</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

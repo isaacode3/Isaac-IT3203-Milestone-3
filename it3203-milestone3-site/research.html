@@ -1,0 +1,174 @@
+research.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research – Responsive Web Design & Accessibility</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <h1 class="logo">RWD & Accessibility</h1>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="research.html" class="nav-link active">Research</a>
+        <a href="quiz.html" class="nav-link">Quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Research Summary</h2>
+    <p>
+      This research focuses on <strong>responsive web design (RWD)</strong> and
+      <strong>web accessibility</strong>. The goal is to connect the practical
+      implementation in this project with widely accepted web development
+      principles and standards.
+    </p>
+
+    <section class="research-section">
+      <h3>1. Responsive Web Design Basics</h3>
+      <p>
+        Responsive web design is a strategy that allows layouts to respond to
+        users' needs and device capabilities. Instead of creating separate
+        desktop and mobile sites, one flexible site adapts to different
+        viewports by changing layout and typography. :contentReference[oaicite:4]{index=4}
+      </p>
+      <p>
+        In this project, the layout is built <em>mobile-first</em>, then
+        enhanced at larger breakpoints using CSS media queries. A single column
+        layout is used for small screens, while tablets and desktops display
+        content in two columns.
+      </p>
+    </section>
+
+    <section class="research-section">
+      <h3>2. CSS Media Queries in Practice</h3>
+      <p>
+        CSS media queries let developers apply styles based on device features
+        such as viewport width, orientation, or user preferences. They use the
+        <code>@media</code> rule with logical tests like
+        <code>(min-width: 768px)</code>. :contentReference[oaicite:5]{index=5}
+      </p>
+      <p>
+        The <code>styles.css</code> file defines breakpoints at 600px and
+        900px. Below 600px the site uses stacked blocks; above 900px it displays
+        two-column grids and a horizontal navigation bar for a more efficient
+        use of screen real estate.
+      </p>
+    </section>
+
+    <section class="research-section">
+      <h3>3. Accessibility and WCAG</h3>
+      <p>
+        The Web Content Accessibility Guidelines (WCAG) 2.1 describe how to
+        make web content more accessible to people with disabilities. They are
+        organized under four principles: <strong>perceivable</strong>,
+        <strong>operable</strong>, <strong>understandable</strong>, and
+        <strong>robust</strong>. :contentReference[oaicite:6]{index=6}
+      </p>
+      <p>
+        This project applies basic WCAG ideas, such as using proper heading
+        hierarchy, providing descriptive link text and image alt attributes, and
+        ensuring sufficient color contrast for text and buttons.
+      </p>
+    </section>
+
+    <section class="research-section">
+      <h3>4. Responsive Design & Modern Best Practices</h3>
+      <p>
+        Modern responsive design emphasizes flexible layouts, relative units,
+        and device-agnostic design patterns. Google’s web.dev documentation
+        highlights the importance of defining the viewport meta tag, using
+        flexbox and grid, and setting breakpoints based on content needs rather
+        than specific devices. :contentReference[oaicite:7]{index=7}
+      </p>
+      <p>
+        In this site, the container width, typography, and images all scale
+        fluidly. Media elements are constrained with
+        <code>max-width: 100%</code>, and padding/margins rely on relative
+        units to maintain readability.
+      </p>
+    </section>
+
+    <section class="research-section">
+      <h3>5. Summary of Key Learnings</h3>
+      <ul>
+        <li>
+          A single responsive codebase is easier to maintain than separate
+          desktop and mobile sites.
+        </li>
+        <li>
+          Media queries, flexible grids, and fluid images form the core of RWD.
+        </li>
+        <li>
+          Accessibility is not optional—WCAG provides a structured way to think
+          about inclusive design.
+        </li>
+        <li>
+          Testing on multiple devices and using browser dev tools is essential
+          to verify responsiveness and usability.
+        </li>
+      </ul>
+    </section>
+
+    <section class="research-section">
+      <h3>Resources, References, and Key Concepts</h3>
+      <p>
+        The following resources were used to guide the design and provide
+        authoritative information on responsive design and accessibility.
+      </p>
+      <ol class="references-list">
+        <li>
+          <strong>MDN Web Docs – Responsive web design.</strong> High-level
+          overview of RWD techniques and patterns. :contentReference[oaicite:8]{index=8}
+        </li>
+        <li>
+          <strong>MDN Web Docs – Using media queries.</strong> Practical
+          examples of <code>@media</code> syntax and usage. :contentReference[oaicite:9]{index=9}
+        </li>
+        <li>
+          <strong>MDN Web Docs – CSS media queries guide.</strong> Explanation
+          of the media queries module and viewport testing. :contentReference[oaicite:10]{index=10}
+        </li>
+        <li>
+          <strong>W3Schools – CSS Responsive Web Design.</strong> Introductory
+          tutorial demonstrating viewport and flexible layouts. :contentReference[oaicite:11]{index=11}
+        </li>
+        <li>
+          <strong>W3Schools – CSS Media Queries.</strong> Examples of basic
+          breakpoint-based media queries. :contentReference[oaicite:12]{index=12}
+        </li>
+        <li>
+          <strong>W3C – WCAG 2.1 Recommendation.</strong> Primary specification
+          defining accessibility success criteria. :contentReference[oaicite:13]{index=13}
+        </li>
+        <li>
+          <strong>W3C WAI – Introduction to Web Accessibility.</strong> Plain-
+          language explanation of accessibility principles. :contentReference[oaicite:14]{index=14}
+        </li>
+        <li>
+          <strong>Google web.dev – Responsive web design basics.</strong>
+          Describes content-first breakpoints and RWD strategy. :contentReference[oaicite:15]{index=15}
+        </li>
+        <li>
+          <strong>Google web.dev – Learn Responsive Design pathway.</strong>
+          Structured course on advanced responsive topics. :contentReference[oaicite:16]{index=16}
+        </li>
+        <li>
+          <strong>W3Resource – Responsive Web Design Overview.</strong>
+          Additional perspective on designing for multiple devices. :contentReference[oaicite:17]{index=17}
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Responsive Web Design & Accessibility Project</p>
+    </div>
+  </footer>
+</body>
+</html>

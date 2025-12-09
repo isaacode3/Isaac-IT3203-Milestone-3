@@ -1,0 +1,106 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Web Design & Accessibility</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <h1 class="logo">RWD & Accessibility</h1>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="research.html" class="nav-link">Research</a>
+        <a href="quiz.html" class="nav-link">Quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <h2>Designing for Every Screen & Every User</h2>
+        <p>
+          This project explores <strong>responsive web design</strong> and
+          <strong>web accessibility</strong>. The goal is to build a site that
+          looks professional and works well on phones, tablets, and desktops
+          while also following best practices for usability and inclusion.
+        </p>
+        <p>
+          Use the navigation menu to read the research summary and test your
+          knowledge with the quiz.
+        </p>
+        <a href="research.html" class="btn">View Research</a>
+      </div>
+      <div class="hero-image-wrapper">
+        <img
+          src="https://via.placeholder.com/500x320?text=Responsive+Layout"
+          alt="Mockup showing a responsive website on laptop, tablet, and phone"
+          class="hero-image"
+        />
+      </div>
+    </section>
+
+    <section class="grid two-column">
+      <article class="card">
+        <h3>What is Responsive Web Design?</h3>
+        <p>
+          Responsive web design (RWD) is an approach that makes web pages render
+          well on all screen sizes, using techniques such as flexible layouts,
+          fluid images, and CSS media queries. :contentReference[oaicite:1]{index=1}
+        </p>
+        <p>
+          This site uses a mobile-first layout, flexbox, and breakpoint-based
+          media queries to adapt its appearance to different viewports.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Why Accessibility Matters</h3>
+        <p>
+          Web accessibility means people with disabilities can perceive,
+          understand, navigate, and interact with websites. :contentReference[oaicite:2]{index=2}
+        </p>
+        <p>
+          Following guidelines like WCAG 2.1 helps ensure content is
+          <em>perceivable, operable, understandable, and robust</em> for as many
+          users as possible. :contentReference[oaicite:3]{index=3}
+        </p>
+      </article>
+    </section>
+
+    <section class="grid two-column">
+      <article class="card">
+        <h3>Project Goals</h3>
+        <ul>
+          <li>Implement a fully responsive multi-page website.</li>
+          <li>Use semantic HTML, external CSS, and JavaScript.</li>
+          <li>
+            Deploy the site to GitHub Pages with a working main menu on all
+            pages.
+          </li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Try the Quiz</h3>
+        <p>
+          After reading the research page, test your understanding of responsive
+          design and accessibility concepts using the interactive quiz
+          application.
+        </p>
+        <a href="quiz.html" class="btn btn-secondary">Go to Quiz</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Responsive Web Design & Accessibility Project</p>
+    </div>
+  </footer>
+</body>
+</html>
